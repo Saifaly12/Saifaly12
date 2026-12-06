@@ -1,74 +1,54 @@
-<h1 align="center">Hi 👋, I'm Saif Ali </h1>
-<h3 align="center">Front-End Developer</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BrunnerLivio/BrunnerLivio/main/images/header.gif" alt="Header Banner" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
+    <img src="./banner-dark.svg" alt="Saif Eldeen Ali" width="100%" />
+  </picture>
+</p>
+
+<h1 align="center">Saif Eldeen Ali</h1>
+
+<p align="center">
+  <b>Front-End Developer</b> &nbsp;·&nbsp; Angular &nbsp;·&nbsp; TypeScript<br/>
+  Mansoura, Egypt
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saif-ali-software/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>     
-  <a href="mailto:saifaldeinali27@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://saifaly12.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d0d0d?style=flat-square&logo=googlechrome&logoColor=C6F24E" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/saif-ali-software/"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=flat-square&logo=linkedin&logoColor=C6F24E" alt="LinkedIn" /></a>
+  <a href="mailto:saifaldeinali27@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0d0d?style=flat-square&logo=gmail&logoColor=C6F24E" alt="Gmail" /></a>
+  <a href="https://github.com/Saifaly12"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=C6F24E" alt="GitHub" /></a>
 </p>
 
-<br>
+<p align="center"><img src="./rule.svg" width="100%" alt="" /></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👨‍💻 About Me</h3>
-      <ul>
-        <li>🚀 Front-End Developer crafting responsive & interactive web applications.</li>
-        <li>🎨 Skilled in <b>HTML5, CSS3, JavaScript (ES6+), Bootstrap, and C++</b>.</li>
-        <li>⚡ Experienced with layout design using <b>Flexbox & CSS Grid</b>, animations, and REST APIs.</li>
-        <li>📚 Currently enhancing my web development skills & learning new front-end tools.</li>
-        <li>🔹 Skilled in <b>TypeScript</b> for typed JavaScript development.</li>
-        <li>🅰️ Learning and building web applications with <b>Angular</b>.</li>
-        <li>🎨 Familiar with <b>Sass (SCSS)</b> for scalable and maintainable styling.</li>
-        <li>💠 Experienced with <b>jQuery</b> for DOM manipulation and interactive web features.</li>
-        <li>🌊 Familiar with <b>Tailwind CSS</b> for utility-first responsive UI development.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Tech Stack & Tools</h3>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS">
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-        <br><br>
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
-        <br><br>
-        <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass">
-        <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery">
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-      </p>
-    </td>
-  </tr>
-</table>
+<h2><img src="https://api.iconify.design/lucide/user.svg?color=%2384cc16" width="20" />&nbsp; About</h2>
 
-<br>
+Front-end developer working mostly in Angular. I build responsive interfaces with clean structure, real motion, and pages that stay light on a slow connection. Management Information Systems graduate, 2024.
 
-<h3>🚀 Featured Projects</h3>
-<ul>
-  <li><b><a href="https://saifaly12.github.io/Mortgage-Calculator/">Mortgage Repayment Calculator</a></b> - Interactive web calculator built with JS, dynamic inputs, and custom CSS styling.</li>
-  <li><b><a href="https://saifaly12.github.io/Portfolio/">My Test Portfolio</a></b> - Front-End Portfolio app</li>
-  <li><b><a href="https://saifaly12.github.io/Contact/">Contact Generator</a></b> - Modern Contact builder featuring glassmorphism design and custom form validations.</li>
-</ul>
+<h2><img src="https://api.iconify.design/lucide/layers.svg?color=%2384cc16" width="20" />&nbsp; Stack</h2>
 
-<br>
-
-<!-- GitHub Stats Section -->
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Saifaly12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Saifaly12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="45%">
+<p>
+  <img src="https://img.shields.io/badge/Angular-0d0d0d?style=flat-square&logo=angular&logoColor=C6F24E" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=C6F24E" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=C6F24E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-0d0d0d?style=flat-square&logo=html5&logoColor=C6F24E" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-0d0d0d?style=flat-square&logo=css3&logoColor=C6F24E" alt="CSS" />
+  <img src="https://img.shields.io/badge/RxJS-0d0d0d?style=flat-square&logo=reactivex&logoColor=C6F24E" alt="RxJS" />
+  <img src="https://img.shields.io/badge/REST%20APIs-0d0d0d?style=flat-square&logo=fastapi&logoColor=C6F24E" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Git-0d0d0d?style=flat-square&logo=git&logoColor=C6F24E" alt="Git" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saifaly12&theme=tokyonight&hide_border=true" alt="Streak Stats" width="94%">
-</p>
+<h2><img src="https://api.iconify.design/lucide/layout-grid.svg?color=%2384cc16" width="20" />&nbsp; Selected work</h2>
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **[Portfolio](https://saifaly12.github.io/)** | Personal site: canvas signature loader, terminal hero, light and dark themes | Angular 19 |
+| **[Mortgage Repayment Calculator](https://saifaly12.github.io/Mortgage-Calculator/)** | Repayment calculator with live inputs and formatted output | JavaScript |
+| **[Contact Generator](https://saifaly12.github.io/Contact/)** | Contact builder with custom form validation | HTML, CSS, JavaScript |
+
+<h2><img src="https://api.iconify.design/lucide/mail.svg?color=%2384cc16" width="20" />&nbsp; Contact</h2>
+
+Open to front-end roles, remote or in Mansoura. Write to [saifaldeinali27@gmail.com](mailto:saifaldeinali27@gmail.com).
+
+<p dir="rtl" align="right">متاح للعمل على مشاريع الواجهات الأمامية، عن بُعد أو من المنصورة.</p>
