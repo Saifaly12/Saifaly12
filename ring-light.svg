@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Available for work: 100%">
+  <g transform="rotate(-90 60 60)">
+    <circle cx="60" cy="60" r="52" fill="none" stroke="#12150f" stroke-opacity="0.14" stroke-width="3"/>
+    <circle cx="60" cy="60" r="52" fill="none" stroke="#4d7c0f" stroke-width="3" stroke-linecap="round"
+            stroke-dasharray="326.73" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" from="326.73" to="0" dur="1.5s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/>
+    </circle>
+  </g>
+  <text x="60" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#12150f">100%</text>
+  <text x="60" y="75" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" letter-spacing="1.4" fill="#6b7264">OPEN</text>
+</svg>
