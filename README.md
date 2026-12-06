@@ -22,6 +22,16 @@
 
 <p align="center"><img src="./rule.svg" width="100%" alt="" /></p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./ring-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./ring-light.svg">
+    <img src="./ring-dark.svg" width="118" height="118" alt="Available for work: 100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>Available for work</sub></p>
+
 <h2><img src="https://api.iconify.design/lucide/user.svg?color=%2384cc16" width="20" />&nbsp; About</h2>
 
 Front-end developer working mostly in Angular. I build responsive interfaces with clean structure, real motion, and pages that stay light on a slow connection. Management Information Systems graduate, 2024.
